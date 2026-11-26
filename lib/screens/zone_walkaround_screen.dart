@@ -1,5 +1,3 @@
-import 'dart:io';
-
 import 'package:flutter/material.dart';
 import 'package:geocoding/geocoding.dart';
 import 'package:geolocator/geolocator.dart';
@@ -478,10 +476,11 @@ class _ZoneWalkAroundScreenState extends State<ZoneWalkAroundScreen> {
                           border: Border.all(color: Colors.grey.shade300),
                         ),
                         child: Text(z['zone_name'] ?? '',
-                            style: TextStyle(
+                            style: const TextStyle(
+                              inherit: false,
                               fontSize: 11,
                               fontWeight: FontWeight.w600,
-                              color: Platform.isIOS ? Colors.black : null,
+                              color: Colors.black,
                             )),
                       ))
                   .toList(),

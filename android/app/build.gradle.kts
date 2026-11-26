@@ -64,5 +64,9 @@ flutter {
 }
 
 dependencies {
+    // Use the 16 KB-compatible bundled ML Kit barcode scanner on Android.
+    implementation("com.google.mlkit:barcode-scanning:17.3.0")
+    implementation("androidx.camera:camera-camera2:1.4.2")
+    implementation("androidx.camera:camera-lifecycle:1.4.2")
     coreLibraryDesugaring("com.android.tools:desugar_jdk_libs:2.1.4")
 }
